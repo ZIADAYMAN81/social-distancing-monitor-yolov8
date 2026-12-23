@@ -6,6 +6,8 @@
 
 A real-time computer vision tool that finds people in a webcam or video feed with **YOLOv8** and flags anyone standing closer than a safe distance. It runs on an ordinary laptop CPU at about **12 frames per second**.
 
+![Positions of 12 people found in one video frame, 11 of them too close to someone, and the counts over the first 12 seconds](docs/detections.png)
+
 ## What it does
 1. **Detects people** in every frame with a pretrained YOLOv8 model (COCO "person" class).
 2. **Estimates where each person stands** (the bottom-centre of their box) and measures the distance between every pair.
